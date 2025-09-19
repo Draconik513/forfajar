@@ -164,7 +164,7 @@ export default function MainMenu({ currentPage, setCurrentPage }) {
                       <ul className="text-pink-300 space-y-2">
                         <li>First Meet: Sept 20, 2024</li>
                         <li>First Date: March 8, 2025</li>
-                        <li>Anniversary: April 4, 2026</li>
+                        <li>Anniversary: April 4, 2025</li>
                       </ul>
                     </div>
                     <div className="bg-pink-800 bg-opacity-50 p-4 rounded-xl border border-pink-400 border-opacity-30">
